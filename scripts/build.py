@@ -7,6 +7,7 @@ from urllib.parse import urlsplit,urljoin
 from xml.sax.saxutils import escape
 import argparse,re,shutil
 from editions import available_editions
+from seo import apply_seo
 ROOT=Path(__file__).resolve().parents[1]
 OLD_ORIGIN='https://bornot-b2b-concept-2026.wry-calf-7403.chatgpt.site'
 p=argparse.ArgumentParser();p.add_argument('--base-url',required=True);p.add_argument('--output',default='_site');args=p.parse_args()
@@ -47,7 +48,7 @@ class Tag(HTMLParser):
 def reader_metadata(text,path):
  """Keep every translated pair self-canonical, including its English fallback."""
  relative=path.relative_to(out).as_posix()
- if relative=='issue-00/index.html':return text # Preserve the legacy redirect's target canonical.
+ if relative in ('issue-00/index.html','404.html'):return text # Preserve the legacy redirect and real 404.
  route='/'+(relative.removesuffix('index.html') if relative.endswith('index.html') else relative)
  russian=route.startswith('/ru/')
  english_route=route[3:] if russian else route
@@ -85,6 +86,7 @@ for path in out.rglob('*.html'):
  text=text.replace('location.replace("/issue-01/"', 'location.replace("'+prefix+'/issue-01/"')
  text=reader_metadata(text,path)
  path.write_text(text)
+apply_seo(out, base)
 # Homepages are independent journal pages; numbered editions keep their own URLs.
 # Discover canonical reader URLs, regardless of attribute order or quote style.
 urls=set()
