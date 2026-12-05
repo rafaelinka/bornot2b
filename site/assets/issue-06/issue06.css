@@ -1,0 +1,19 @@
+
+:root{--i6-accent:#b6412d;--i6-soft:#f6e3d9}
+.i6-draft{padding:12px 18px;margin:20px 0;border-left:4px solid var(--i6-accent);background:var(--i6-soft);font-size:12px;line-height:1.6;color:#55372c}
+.i6-draft strong{font-size:10px;text-transform:uppercase;letter-spacing:.1em;margin-right:8px}
+.i6-language{font-size:10px;color:#76766c}
+.i6-cover-fallback{min-height:500px;background:#bf4431;color:#fff9eb;padding:32px;display:flex;flex-direction:column;justify-content:space-between}
+.i6-cover-fallback strong{font-size:55px;letter-spacing:-.06em}.i6-cover-fallback span{font-size:62px;font-weight:900;line-height:.95;letter-spacing:-.06em}.i6-cover-fallback small{font-size:13px}
+.i6-no-art{padding-top:6px}.i6-no-art .i5-card-copy{min-height:310px}
+.i6-standalone .site-head{position:sticky;top:0}.i6-view[hidden]{display:none!important}
+.i6-book-pending{padding:35px;background:#efe8d8;border:1px solid #c9c6b9;border-radius:12px}.i6-book-pending h3{font-size:34px;line-height:1.1;letter-spacing:-.04em}
+.i6-check{margin:30px 0;padding:24px;background:#f1f1e6;border-left:4px solid #b6412d}.i6-check h2{margin-top:0!important}
+.i6-badge{font-size:9px;text-transform:uppercase;letter-spacing:.1em;display:inline-block;padding:6px 8px;background:var(--i6-soft);color:#713a2a;border-radius:3px}
+.i5-rule>span:last-child{max-width:260px;text-align:right}.i5-reader-body p{overflow-wrap:anywhere}
+.i6-review-footer{font-size:11px;color:#777;padding:18px 0;border-top:1px solid #ddd}
+.i6-calc{margin:38px 0;padding:24px;border:1px solid #c9c6b9;border-top:4px solid var(--i6-accent);background:#faf6ec}.i6-calc h2{margin-top:0!important}.i6-calc-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.i6-calc label{display:grid;gap:7px;font-weight:600;font-size:14px;line-height:1.5}.i6-calc input{box-sizing:border-box;width:100%;min-width:0;padding:12px;border:1px solid #999;background:white;color:#222;font:inherit;border-radius:4px}.i6-calc button{padding:10px 15px;border:1px solid #777;background:#fff;cursor:pointer;font:inherit}.i6-calc input:focus-visible,.i6-calc button:focus-visible{outline:3px solid #b6412d;outline-offset:3px}.i6-calc [data-calc-output]{margin-top:20px;padding:18px;background:#efe8d8}.i6-calc dl{display:grid;grid-template-columns:1fr 1.4fr;gap:12px;margin:0}.i6-calc dd{margin:0;text-align:right;font-weight:700}.i6-calc-note{font-size:12px!important;line-height:1.6!important}.i6-calc [data-error]{color:#8f241d;border:1px solid #8f241d}
+@media(max-width:500px){.i6-calc{padding:16px}.i6-calc-fields{grid-template-columns:1fr}.i6-calc dl{grid-template-columns:1fr}.i6-calc dd{text-align:left}}
+@media(max-width:700px){.i6-cover-fallback{min-height:450px}.i6-cover-fallback strong{font-size:42px}.i6-cover-fallback span{font-size:55px}.i6-language{display:none}}
+
+.archive-cover-grid .archive-cover-06{background:#b6412d;color:#fff7e6;grid-column:1/-1;grid-template-columns:.85fr 1fr;grid-template-rows:auto;align-items:center;gap:35px;padding:26px}.archive-cover-grid .archive-cover-06>img{width:100%;height:auto;aspect-ratio:2/3;object-fit:contain;max-height:560px}.archive-cover-06 .archive-cover-copy h2{font-size:clamp(32px,4vw,60px)}@media(max-width:590px){.archive-cover-grid .archive-cover-06{display:block;padding:20px}}
