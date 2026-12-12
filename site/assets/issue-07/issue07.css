@@ -101,3 +101,13 @@ body:not(.js-ready) .review-page[lang=ru][hidden]{display:block!important}body:n
 
 /* A public reader contains one screen and remains readable without JavaScript. */
 .review-page,body:not(.js-ready) .review-page[lang=en]{display:block!important}.review-banner{display:none!important}.review-page main{scroll-margin-top:150px}
+
+/* Keep each figure and its label together; card artwork has a zero line-height. */
+.issue-seven .number-teaser{grid-template-columns:repeat(2,minmax(0,1fr));align-content:center;align-items:start;gap:24px;padding:clamp(24px,4vw,48px);min-height:260px;line-height:normal}
+.issue-seven .number-stat{display:flex;flex-direction:column;gap:12px;min-width:0}
+.issue-seven .number-stat>*{grid-area:auto}
+.issue-seven .number-stat .number-value{display:block;font:800 clamp(44px,5.5vw,76px)/1.05 Arial,sans-serif;letter-spacing:-.04em;white-space:nowrap}
+.issue-seven .number-stat .number-label{display:block;font:400 15px/1.5 Arial,sans-serif;overflow-wrap:anywhere}
+@media(max-width:600px){.issue-seven .number-teaser{grid-template-columns:1fr;gap:28px;min-height:0;padding:24px}.issue-seven .number-stat .number-value{font-size:50px}}
+
+.issue-seven .number-card-art{text-decoration:none}
