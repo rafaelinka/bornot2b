@@ -1,0 +1,11 @@
+{
+  "worksheet": "All values reflected safely; reset verified; no external send",
+  "views": 11,
+  "chart": "production and turnover values verified",
+  "responsive": {
+    "390": "no document overflow across all views",
+    "768": "no document overflow across all views",
+    "1440": "no document overflow across all views"
+  },
+  "console_errors": []
+}

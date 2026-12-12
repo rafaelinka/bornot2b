@@ -1,0 +1,83 @@
+{
+  "exone": {
+    "path": "assets/exone.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 412500,
+    "origin": "image_gen built-in",
+    "generated_on": "2026-12-12",
+    "scene": "Editorial illustration; not a photograph or actual product interface"
+  },
+  "pirelli": {
+    "path": "assets/pirelli.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 497954,
+    "origin": "image_gen built-in",
+    "generated_on": "2026-12-12",
+    "scene": "Editorial illustration; not a photograph or actual product interface"
+  },
+  "cover": {
+    "path": "assets/cover.webp",
+    "width": 1024,
+    "height": 1536,
+    "bytes": 273840,
+    "origin": "image_gen built-in",
+    "generated_on": "2026-12-12",
+    "scene": "Editorial illustration; not a photograph or actual product interface"
+  },
+  "kitsch": {
+    "path": "assets/kitsch.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 412438,
+    "origin": "image_gen built-in",
+    "generated_on": "2026-12-12",
+    "scene": "Editorial illustration; not a photograph or actual product interface"
+  },
+  "cargox": {
+    "path": "assets/cargox.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 361958,
+    "origin": "image_gen built-in",
+    "generated_on": "2026-12-12",
+    "scene": "Editorial illustration; not a photograph or actual product interface"
+  },
+  "oreca": {
+    "path": "assets/oreca.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 366242,
+    "origin": "image_gen built-in",
+    "generated_on": "2026-12-12",
+    "scene": "Editorial illustration; not a photograph or actual product interface"
+  },
+  "calmer": {
+    "path": "assets/calmer.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 523644,
+    "origin": "image_gen built-in",
+    "generated_on": "2026-12-12",
+    "scene": "Editorial illustration; not a photograph or actual product interface"
+  },
+  "kibo": {
+    "path": "assets/kibo.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 328816,
+    "origin": "image_gen built-in",
+    "generated_on": "2026-12-12",
+    "scene": "Editorial illustration; not a photograph or actual product interface"
+  },
+  "onestop": {
+    "path": "assets/onestop.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 395568,
+    "origin": "image_gen built-in",
+    "generated_on": "2026-12-12",
+    "scene": "Editorial illustration; not a photograph or actual product interface"
+  }
+}
