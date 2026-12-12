@@ -258,5 +258,45 @@
     "path": "/assets/social/4d50db3340cc.jpg",
     "width": 1200,
     "height": 800
+  },
+  "/assets/issue-07/oreca.webp": {
+    "path": "/assets/issue-07/oreca-social.jpg",
+    "width": 1200,
+    "height": 800
+  },
+  "/assets/issue-07/pirelli.webp": {
+    "path": "/assets/issue-07/pirelli-social.jpg",
+    "width": 1200,
+    "height": 800
+  },
+  "/assets/issue-07/kibo.webp": {
+    "path": "/assets/issue-07/kibo-social.jpg",
+    "width": 1200,
+    "height": 800
+  },
+  "/assets/issue-07/exone.webp": {
+    "path": "/assets/issue-07/exone-social.jpg",
+    "width": 1200,
+    "height": 800
+  },
+  "/assets/issue-07/onestop.webp": {
+    "path": "/assets/issue-07/onestop-social.jpg",
+    "width": 1200,
+    "height": 800
+  },
+  "/assets/issue-07/kitsch.webp": {
+    "path": "/assets/issue-07/kitsch-social.jpg",
+    "width": 1200,
+    "height": 800
+  },
+  "/assets/issue-07/cargox.webp": {
+    "path": "/assets/issue-07/cargox-social.jpg",
+    "width": 1200,
+    "height": 800
+  },
+  "/assets/issue-07/calmer.webp": {
+    "path": "/assets/issue-07/calmer-social.jpg",
+    "width": 1200,
+    "height": 800
   }
 }

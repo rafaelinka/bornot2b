@@ -8,7 +8,7 @@ Owner-approved English edition 01 and voluntary Boosty support were approved for
 
 - Main site: https://bornot2b.com/ — English by default.
 - Russian edition: https://bornot2b.com/ru/.
-- Permanent issue pages: `/issue-01/` through `/issue-06/`, with Russian counterparts under `/ru/`. The archive shows each issue as an illustrated cover at `/archive/`.
+- Permanent issue pages: `/issue-01/` through `/issue-07/`, with Russian counterparts under `/ru/`. The archive shows each issue as an illustrated cover at `/archive/`.
 - Both homepages are permanent journal pages with their own canonical URLs, a cover linking directly to the latest numbered issue, and selected article links. The build preserves these pages instead of replacing them with an issue copy.
 - Each numbered issue and full analysis retains its permanent address after a newer issue appears. The build requires matching English and Russian pages for every issue.
 - Each reader page links to its language counterpart.
