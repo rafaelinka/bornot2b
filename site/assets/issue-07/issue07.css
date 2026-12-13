@@ -111,3 +111,11 @@ body:not(.js-ready) .review-page[lang=ru][hidden]{display:block!important}body:n
 @media(max-width:600px){.issue-seven .number-teaser{grid-template-columns:1fr;gap:28px;min-height:0;padding:24px}.issue-seven .number-stat .number-value{font-size:50px}}
 
 .issue-seven .number-card-art{text-decoration:none}
+
+/* Give the book illustration enough space to read as a scene. */
+.book-feature.book-feature-illustrated{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,3vw,40px);padding:clamp(20px,2.5vw,32px)}
+.book-feature-art{display:block;min-width:0;line-height:0;border-radius:16px;overflow:hidden;text-decoration:none}
+.book-feature-art img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:contain}
+.book-feature-illustrated .book-feature-copy{min-width:0}
+.book-feature-illustrated .book-feature-copy .book-feature-authors{font:700 12px/1.6 Arial,sans-serif;color:#625362}
+@media(max-width:800px){.book-feature.book-feature-illustrated{grid-template-columns:1fr;gap:25px}}
