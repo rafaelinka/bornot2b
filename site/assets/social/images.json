@@ -303,5 +303,60 @@
     "path": "/assets/issue-07/book-social.jpg",
     "width": 1200,
     "height": 800
+  },
+  "/assets/issue-08/cover.webp": {
+    "path": "/assets/issue-08/cover-social.jpg",
+    "width": 1024,
+    "height": 1536
+  },
+  "/assets/issue-08/vivici.webp": {
+    "path": "/assets/issue-08/vivici-social.jpg",
+    "width": 1536,
+    "height": 1024
+  },
+  "/assets/issue-08/dana.webp": {
+    "path": "/assets/issue-08/dana-social.jpg",
+    "width": 1536,
+    "height": 1024
+  },
+  "/assets/issue-08/hydro.webp": {
+    "path": "/assets/issue-08/hydro-social.jpg",
+    "width": 1536,
+    "height": 1024
+  },
+  "/assets/issue-08/book.webp": {
+    "path": "/assets/issue-08/book-social.jpg",
+    "width": 1536,
+    "height": 1024
+  },
+  "/assets/issue-08/agility.webp": {
+    "path": "/assets/issue-08/agility-social.jpg",
+    "width": 1536,
+    "height": 667
+  },
+  "/assets/issue-08/tools.webp": {
+    "path": "/assets/issue-08/tools-social.jpg",
+    "width": 1536,
+    "height": 569
+  },
+  "/assets/issue-08/market.webp": {
+    "path": "/assets/issue-08/market-social.jpg",
+    "width": 1122,
+    "height": 1402
+  },
+  "/assets/issue-08/oatey.webp": {
+    "path": "/assets/issue-08/oatey-social.jpg",
+    "width": 1295,
+    "height": 1215
+  },
+  "/assets/issue-08/lifeward.webp": {
+    "path": "/assets/issue-08/lifeward-social.jpg",
+    "width": 1231,
+    "height": 1277
+  },
+  "/assets/issue-08/closing.webp": {
+    "path": "/assets/issue-08/closing-social.jpg",
+    "width": 1536,
+    "height": 785
   }
 }

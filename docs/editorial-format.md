@@ -22,7 +22,7 @@ International means varied industries and countries, clear local context and spe
 8. **Books in Practice** — an editorial choice outside the news window: ideas from the actual book, short attributed quotations, original application scenarios and limits. No scores.
 9. **The Monday Move** — one bounded team conversation or action. Avoid a generic list of productivity advice.
 
-Tool Watch belongs beside the relevant process, rather than repeating the same announcement as a separate story. Not every lens must appear every week; the issue follows the strength of the material.
+Tools of the Week is a standalone rubric from issue 08: new products and substantial updates within the publication window. Each review covers the business task, access and price, limitations, the actual scope of testing and an editorial assessment. Vendor statements and measured results remain distinct. Do not build proprietary business tools for an issue. Do not count the same announcement twice. Not every rotating lens must appear every week; the issue follows the strength of the material.
 
 ## Issue 01 adaptation
 
@@ -43,7 +43,7 @@ Use clear US English, concrete verbs and industry terms explained on first use. 
 
 Retain the bee identity, system fonts, bright palettes and rounded layouts. White cartoon characters act out each story, with no frame around the illustration itself. Company marks provide editorial context, never an implied endorsement. Motion is optional and respects reduced-motion preferences.
 
-Story illustrations include one small living bee watching the characters work from above. Use the established character seen in the issue 02 and 03 closing scenes: a round yellow face, black oval eyes, a small smile, round-tipped antennae, a striped body, white loop-shaped wings and little yellow feet. Vary its perch or hovering pose to fit the scene, with its attention directed toward the activity. Keep it secondary to the story. The bee is a character in the scene; the masthead retains its existing logo. Check left and right hands, physical contact with props and the reading direction of working documents after every image edit.
+Story illustrations include one small living bee watching the characters work from above. Use the established character seen in the issue 02 and 03 closing scenes: a round yellow face, black oval eyes, a small smile, round-tipped antennae, a striped body, white loop-shaped wings and little yellow feet. Vary its perch or hovering pose to fit the scene, with its attention directed toward the activity. Keep it secondary to the story. The bee is a character in the scene; the masthead retains its existing logo. Check left and right hands, physical contact with props and the reading direction of working documents after every image edit. New artwork follows [the illustration standard](illustration-standard.md). Record review of the final source bytes in `docs/image-reviews/issue-NN.json`; validation rejects changed or unreviewed images from issue 08 onward. This record is an AI-assisted visual check, not a claim of independent human review.
 
 ## Evidence and release workflow
 

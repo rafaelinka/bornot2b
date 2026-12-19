@@ -8,7 +8,7 @@ Owner-approved English edition 01 and voluntary Boosty support were approved for
 
 - Main site: https://bornot2b.com/ — English by default.
 - Russian edition: https://bornot2b.com/ru/.
-- Permanent issue pages: `/issue-01/` through `/issue-07/`, with Russian counterparts under `/ru/`. The archive shows each issue as an illustrated cover at `/archive/`.
+- Permanent issue pages: `/issue-01/` through `/issue-08/`, with Russian counterparts under `/ru/`. The archive shows each issue as an illustrated cover at `/archive/`.
 - Both homepages are permanent journal pages with their own canonical URLs, a cover linking directly to the latest numbered issue, and selected article links. The build preserves these pages instead of replacing them with an issue copy.
 - Each numbered issue and full analysis retains its permanent address after a newer issue appears. The build requires matching English and Russian pages for every issue.
 - Each reader page links to its language counterpart.
@@ -18,7 +18,7 @@ Boosty Basic verification is complete and a primary RUB payout card is linked. R
 
 ## Editorial approach
 
-Primary-source facts, company claims and editorial interpretation are distinguished. Text and illustrations are prepared with AI assistance. No independent human fact-check or English copyedit is claimed. See docs/editorial-format.md.
+Primary-source facts, company claims and editorial interpretation are distinguished. Text and illustrations are prepared with AI assistance. No independent human fact-check or English copyedit is claimed. See docs/editorial-format.md. New artwork is reviewed against docs/illustration-standard.md; the build verifies that the image bytes match the recorded visual review.
 
 The site uses system fonts; it distributes no font files. Raw book files, internal research notes and credentials are excluded. Third-party rights in books and company marks remain with their owners. Rights clearance of third-party imagery should not be assumed from AI generation.
 

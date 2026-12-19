@@ -198,5 +198,7 @@ while queue:
   if target in docs and target not in reachable:reachable.add(target);queue.append(target)
 for path,doc in docs.items():
  if 'issue-00' not in path.parts and doc.canonical in sitemap_urls and path not in reachable:errors.append(f'{path}: orphan canonical page')
+from illustration_review import review_errors
+errors.extend(review_errors(root,ROOT))
 if errors:print('\n'.join(errors));sys.exit(1)
 print(f'PASS: {len(docs)} reader pages, {count} local references, no raw books or internal editorial content.')

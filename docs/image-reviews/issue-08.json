@@ -1,0 +1,215 @@
+{
+  "issue": "08",
+  "reviewed_on": "2026-12-19",
+  "review_method": "AI-assisted visual inspection of all final source files, 34 enlarged hand ROIs, six cutouts on cream and dark backgrounds, RU/EN cover typography and final desktop/390px page layouts. Not an automatic anatomy test.",
+  "hand_model": "Exactly four distinct long fingers plus one distinct opposable thumb. Fully visible hands must expose all five. Mechanical grippers are separate.",
+  "images": [
+    {
+      "file": "assets/issue-08/cover.webp",
+      "sha256": "563df8d53623607f7854d99161e369104ead84107ddc5db18578f8f018bcf4c1",
+      "status": "accepted",
+      "checks": {
+        "hands": true,
+        "limbs": true,
+        "props": true,
+        "text_orientation": true,
+        "bee": true,
+        "edges": true,
+        "layout": true
+      },
+      "notes": "V07 redrawn against the shared five-digit visual reference; all hands re-inspected. Previous v06 hand review superseded. V07 source files and 34 enlarged hand ROIs checked; natural thumb occlusion in grips distinguished from missing fingers. Final desktop and 390px responsive layout checked.",
+      "human_hand_count": 6
+    },
+    {
+      "file": "assets/issue-08/vivici.webp",
+      "sha256": "2abadf532a7360fdb7269f25c52eaa3832e67b99a7cc79376db5ad105ac799f9",
+      "status": "accepted",
+      "checks": {
+        "hands": true,
+        "limbs": true,
+        "props": true,
+        "text_orientation": true,
+        "bee": true,
+        "edges": true,
+        "layout": true
+      },
+      "notes": "V07 redrawn against the shared five-digit visual reference; all hands re-inspected. Previous v06 hand review superseded. V07 source files and 34 enlarged hand ROIs checked; natural thumb occlusion in grips distinguished from missing fingers. Final desktop and 390px responsive layout checked.",
+      "human_hand_count": 4
+    },
+    {
+      "file": "assets/issue-08/dana.webp",
+      "sha256": "552b24a8463f77e83b7a3962f5368b7acda593aecb8c6b00e017ab61e3e7c8a4",
+      "status": "accepted",
+      "checks": {
+        "hands": true,
+        "limbs": true,
+        "props": true,
+        "text_orientation": true,
+        "bee": true,
+        "edges": true,
+        "layout": true
+      },
+      "notes": "V07 redrawn against the shared five-digit visual reference; all hands re-inspected. Previous v06 hand review superseded. V07 source files and 34 enlarged hand ROIs checked; natural thumb occlusion in grips distinguished from missing fingers. Final desktop and 390px responsive layout checked.",
+      "human_hand_count": 4
+    },
+    {
+      "file": "assets/issue-08/hydro.webp",
+      "sha256": "4cbbd9cbe1a74581caa636163e0e8cd596c6055de29aef21c1d533c74bf24dec",
+      "status": "accepted",
+      "checks": {
+        "hands": true,
+        "limbs": true,
+        "props": true,
+        "text_orientation": true,
+        "bee": true,
+        "edges": true,
+        "layout": true
+      },
+      "notes": "V07 redrawn against the shared five-digit visual reference; all hands re-inspected. Previous v06 hand review superseded. V07 source files and 34 enlarged hand ROIs checked; natural thumb occlusion in grips distinguished from missing fingers. Final desktop and 390px responsive layout checked.",
+      "human_hand_count": 4
+    },
+    {
+      "file": "assets/issue-08/book.webp",
+      "sha256": "e98d06b38090abb3009de079ed8894470435e54355ac5f9aabe63dab0f955c22",
+      "status": "accepted",
+      "checks": {
+        "hands": true,
+        "limbs": true,
+        "props": true,
+        "text_orientation": true,
+        "bee": true,
+        "edges": true,
+        "layout": true
+      },
+      "notes": "V07 redrawn against the shared five-digit visual reference; all hands re-inspected. Previous v06 hand review superseded. V07 source files and 34 enlarged hand ROIs checked; natural thumb occlusion in grips distinguished from missing fingers. Final desktop and 390px responsive layout checked.",
+      "human_hand_count": 4
+    },
+    {
+      "file": "assets/issue-08/agility.webp",
+      "sha256": "d19d2e3e792bde2239d423fbb1186179aa32612d3ff1a5731461a6e822891bd9",
+      "status": "accepted",
+      "checks": {
+        "hands": true,
+        "limbs": true,
+        "props": true,
+        "text_orientation": true,
+        "bee": true,
+        "edges": true,
+        "layout": true
+      },
+      "notes": "V07 redrawn against the shared five-digit visual reference; all hands re-inspected. Previous v06 hand review superseded. V07 source files and 34 enlarged hand ROIs checked; natural thumb occlusion in grips distinguished from missing fingers. Final desktop and 390px responsive layout checked.",
+      "human_hand_count": 2
+    },
+    {
+      "file": "assets/issue-08/tools.webp",
+      "sha256": "9eb5998964b640efe4e05c9f02405e87cfee6d2d1cffa9591e4cab21ff25dcdc",
+      "status": "accepted",
+      "checks": {
+        "hands": true,
+        "limbs": true,
+        "props": true,
+        "text_orientation": true,
+        "bee": true,
+        "edges": true,
+        "layout": true
+      },
+      "notes": "V07 redrawn against the shared five-digit visual reference; all hands re-inspected. Previous v06 hand review superseded. V07 source files and 34 enlarged hand ROIs checked; natural thumb occlusion in grips distinguished from missing fingers. Final desktop and 390px responsive layout checked.",
+      "human_hand_count": 4
+    },
+    {
+      "file": "assets/issue-08/market.webp",
+      "sha256": "133b3ca4d384e1773bb2602a047756069d3669c2d445ec383563a34b1b2101ad",
+      "status": "accepted",
+      "checks": {
+        "hands": true,
+        "limbs": true,
+        "props": true,
+        "text_orientation": true,
+        "bee": true,
+        "edges": true,
+        "layout": true
+      },
+      "notes": "V07 redrawn against the shared five-digit visual reference; all hands re-inspected. Previous v06 hand review superseded. V07 source files and 34 enlarged hand ROIs checked; natural thumb occlusion in grips distinguished from missing fingers. Final desktop and 390px responsive layout checked.",
+      "human_hand_count": 2
+    },
+    {
+      "file": "assets/issue-08/oatey.webp",
+      "sha256": "728580560c9974c1d96c5fd763dc4624950f09e92d812b81d58b49f77d1666db",
+      "status": "accepted",
+      "checks": {
+        "hands": true,
+        "limbs": true,
+        "props": true,
+        "text_orientation": true,
+        "bee": true,
+        "edges": true,
+        "layout": true
+      },
+      "notes": "V07 redrawn against the shared five-digit visual reference; all hands re-inspected. Previous v06 hand review superseded. V07 source files and 34 enlarged hand ROIs checked; natural thumb occlusion in grips distinguished from missing fingers. Final desktop and 390px responsive layout checked.",
+      "human_hand_count": 2
+    },
+    {
+      "file": "assets/issue-08/lifeward.webp",
+      "sha256": "aaf8d507c9197d3925499f1878b1c2536f91aaf70f6373dd866a54e1f07a1fcc",
+      "status": "accepted",
+      "checks": {
+        "hands": true,
+        "limbs": true,
+        "props": true,
+        "text_orientation": true,
+        "bee": true,
+        "edges": true,
+        "layout": true
+      },
+      "notes": "V07 redrawn against the shared five-digit visual reference; all hands re-inspected. Previous v06 hand review superseded. V07 source files and 34 enlarged hand ROIs checked; natural thumb occlusion in grips distinguished from missing fingers. Final desktop and 390px responsive layout checked.",
+      "human_hand_count": 2
+    },
+    {
+      "file": "assets/issue-08/closing.webp",
+      "sha256": "988c1b2ee9e7e676cedec9f4003f1ad552803a33274c41483fca4676e5db28bb",
+      "status": "accepted",
+      "checks": {
+        "hands": true,
+        "limbs": true,
+        "props": true,
+        "text_orientation": true,
+        "bee": true,
+        "edges": true,
+        "layout": true
+      },
+      "notes": "Single bee, notebook/ribbon/pencil/peel contact and edges reviewed; no human hands. V07 retained ornament rechecked on cream and dark backgrounds.",
+      "human_hand_count": 0
+    }
+  ],
+  "layout_observations": {
+    "desktop_document_width": 1348,
+    "desktop_scroll_width": 1348,
+    "narrow_iframe_width": 390,
+    "narrow_document_width": 375,
+    "narrow_scroll_width": 375,
+    "book_chapters_each_language": 11,
+    "direct_book_link_heading_top": 100.296875,
+    "language_switch_preserves_section": true,
+    "archive_covers": 8,
+    "edge_proof": "All six transparent illustrations viewed on light and dark backgrounds.",
+    "revision": "v07",
+    "cover_typography": "RU and EN exact SVG lettering over unchanged reviewed artwork; title positioned on the light wall."
+  },
+  "revision": "v07",
+  "hand_reference": "docs/character-hands-five.webp",
+  "human_hands_reviewed": 34,
+  "derived_covers": [
+    {
+      "file": "assets/issue-08/cover-en.svg",
+      "source": "assets/issue-08/cover.webp",
+      "sha256": "9aea4ea164f0ea280f4ad43d7139322daf8423fdbbd74a068019240da34698e4",
+      "status": "accepted"
+    },
+    {
+      "file": "assets/issue-08/cover-ru.svg",
+      "source": "assets/issue-08/cover.webp",
+      "sha256": "4335577fff5ba81e54eb2a8c16876156f8c3c8e2b20fd679527de4d5e6ad8a9c",
+      "status": "accepted"
+    }
+  ]
+}
